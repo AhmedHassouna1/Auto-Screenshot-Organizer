@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Screenshot Organizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h2>Auto Screenshot Organizer</h2>
+    <div class="buttons">
+      <button id="take-screenshot">📸 Take Screenshot</button>
+      <button id="capture-area">✂️ Capture Area</button>
+      <button id="search-screenshots">🔍 Search Screenshots</button>
+    </div>
+
+    <div id="search-container" class="hidden">
+      <input type="text" id="search-input" placeholder="Search by project, keyword, or URL">
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
