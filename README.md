@@ -1,26 +1,47 @@
-# Auto Screenshot Organizer 📸
+<h1 align="center">📸 Auto Screenshot Organizer</h1>
 
-Auto Screenshot Organizer is a Chrome extension designed to help you manage your screenshots efficiently. Perfect for work, study, and design projects.
+<p align="center">
+  <b>Organize your screenshots automatically — smart, fast, and clean.</b><br>
+  A Chrome extension that helps you take and manage screenshots effortlessly.
+</p>
 
-## Features
+---
 
-- Take full-page screenshots or selected area screenshots.
-- Automatically prompt for a name before saving.
-- Save screenshots locally and keep organized by project or website.
-- Quick search by keyword, URL, or project.
-- Easy sharing options (optional in future versions).
+## 🚀 Overview
+**Auto Screenshot Organizer** is a Chrome extension that allows you to:
+- Capture a full page or a selected area.
+- Automatically name and categorize screenshots.
+- Save them locally or to Google Drive (future update).
+- Instantly search screenshots by website or keywords.
 
-## Installation
+---
 
-1. Download or clone this repository.
-2. Open Chrome → Extensions → Enable Developer Mode.
-3. Click **Load unpacked** and select the folder.
+## 🖼️ Features
+✅ Take full-page screenshots directly from the extension popup.  
+✅ Capture a specific area of the screen with one click.  
+✅ Rename and tag each screenshot before saving.  
+✅ Automatically organize images with timestamps.  
+✅ Search your saved screenshots by name, website, or date.  
+✅ (Coming soon) — Share screenshots directly via short links or email.
 
-## Screenshots
+---
 
-![Popup](icons/screenshot_popup.png)
-![Capture Area](icons/screenshot_area.png)
+## 🛠️ Tech Stack
+- **Manifest v3**
+- **HTML, CSS, JavaScript**
+- **Chrome Extensions API (Tabs, Downloads, Storage)**
+- **Local Storage + Download Integration**
 
-## License
+---
 
-MIT License
+## 📸 Demo Preview
+<p align="center">
+  <img src="icons/icon16.png" width="600" alt="Popup UI">
+</p>
+
+---
+
+## ⚙️ Installation
+1. Download or clone the repository:
+   ```bash
+   git clone https://github.com/AhmedHassouna1/Auto-Screenshot-Organizer.git
